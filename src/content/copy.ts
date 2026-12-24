@@ -1,10 +1,15 @@
+import heroOfficeImg from '../assets/images/hero_it_team_office_1798103095956.jpg';
+import manufacturingWarehouseImg from '../assets/images/manufacturing_warehouse_it_1798103093816.jpg';
+import serviceDeskImg from '../assets/images/service_day_to_day_support_1798103095051.jpg';
+import teamPortraitImg from '../assets/images/about_small_team_portrait_1798103095275.jpg';
+
 export type Locale = 'en' | 'fr';
 
 export const IMAGE_ASSETS = {
-  heroOffice: '/src/assets/images/hero_it_team_office_1798103095956.jpg',
-  manufacturingWarehouse: '/src/assets/images/manufacturing_warehouse_it_1798103093816.jpg',
-  serviceDesk: '/src/assets/images/service_day_to_day_support_1798103095051.jpg',
-  teamPortrait: '/src/assets/images/about_small_team_portrait_1798103095275.jpg',
+  heroOffice: heroOfficeImg,
+  manufacturingWarehouse: manufacturingWarehouseImg,
+  serviceDesk: serviceDeskImg,
+  teamPortrait: teamPortraitImg,
 } as const;
 
 export interface ServiceItem {

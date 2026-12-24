@@ -1,5 +1,5 @@
 export const BRAND_LOGO_SRC =
-  '/assets/aistudio/Modern_IT_Support_Logo_with_Security_Shield_cef510e1.png';
+  `${import.meta.env.BASE_URL}assets/aistudio/Modern_IT_Support_Logo_with_Security_Shield_cef510e1.png`;
 
 interface LogoProps {
   variant?: 'header' | 'full';
