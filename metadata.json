@@ -1,0 +1,6 @@
+{
+  "name": "Your IT Team",
+  "description": "Approachable managed IT, cybersecurity, and Microsoft 365 support for small businesses with 10 to 50 employees. Bilingual English and French homepage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
